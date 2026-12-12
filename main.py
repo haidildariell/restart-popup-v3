@@ -10,7 +10,12 @@ POPUP_TEXT = (
 
 
 def render_popup() -> str:
-    """Return the single honest popup line, exactly as submitted."""
+    """Return the single honest popup line, exactly as submitted.
+
+    The joke escalates in three confessions: the worst two minutes
+    of the night, the unsaved FINAL_v9_REAL file, and a last save
+    that predates every good idea — then two buttons, neither safe.
+    """
     return POPUP_TEXT
 
 
